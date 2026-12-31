@@ -1,0 +1,13 @@
+{
+  "name": "rankai",
+  "description": "RankAI by MARREK: SEO, GEO and AEO audits, fixes and content for your site in Claude Code.",
+  "owner": { "name": "MARREK", "email": "marrek@marrek.app" },
+  "plugins": [
+    {
+      "name": "seo-geo-aeo",
+      "source": "./plugin",
+      "description": "RankAI: audit a site for SEO, GEO and AEO from its code and the live site, fix the free issues in code, draft pages for AI answers.",
+      "category": "seo"
+    }
+  ]
+}

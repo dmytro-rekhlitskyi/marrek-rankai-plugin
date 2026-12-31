@@ -1,0 +1,44 @@
+{
+  "name": "seo-geo-aeo",
+  "displayName": "RankAI: SEO, GEO and AEO audit",
+  "version": "1.0.0",
+  "description": "RankAI: audit a site for SEO, GEO and AEO from its code and the live site, fix the free issues in code, draft pages for AI answers.",
+  "author": {
+    "name": "MARREK",
+    "email": "marrek@marrek.app",
+    "url": "https://rankai.marrek.app"
+  },
+  "homepage": "https://rankai.marrek.app",
+  "repository": "https://github.com/dmytro-rekhlitskyi/marrek-rankai-plugin",
+  "license": "LicenseRef-PolyForm-Internal-Use-1.0.0",
+  "keywords": [
+    "seo",
+    "geo",
+    "aeo",
+    "ai-search",
+    "audit",
+    "structured-data",
+    "robots-txt",
+    "llms-txt"
+  ],
+  "documentationUrl": "https://github.com/dmytro-rekhlitskyi/marrek-rankai-plugin#readme",
+  "supportUrl": "https://github.com/dmytro-rekhlitskyi/marrek-rankai-plugin/issues",
+  "privacyPolicyUrl": "https://rankai.marrek.app/privacy",
+  "termsOfServiceUrl": "https://rankai.marrek.app/terms",
+  "userConfig": {
+    "api_url": {
+      "type": "string",
+      "title": "RankAI console address",
+      "description": "Keep the default. It is used only together with a project token.",
+      "required": false,
+      "default": "https://rankai.marrek.app"
+    },
+    "api_token": {
+      "type": "string",
+      "title": "RankAI project token",
+      "description": "Optional. A project token from the RankAI console sends audits there. Leave empty to work locally: reports stay in the repository.",
+      "required": false,
+      "sensitive": true
+    }
+  }
+}

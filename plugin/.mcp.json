@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "audit": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/index.js"],
+      "env": {
+        "RANKAI_API_URL": "${user_config.api_url}",
+        "RANKAI_API_TOKEN": "${user_config.api_token}",
+        "RANKAI_DATA_DIR": "${CLAUDE_PLUGIN_DATA}",
+        "PLAYWRIGHT_BROWSERS_PATH": "${CLAUDE_PLUGIN_DATA}/browsers"
+      }
+    }
+  }
+}
